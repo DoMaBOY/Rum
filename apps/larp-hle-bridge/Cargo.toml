@@ -1,0 +1,18 @@
+[package]
+name = "larp-hle-bridge"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+larp-hle.workspace = true
+larp-game.workspace = true
+blake3.workspace = true
+
+[lints]
+workspace = true
